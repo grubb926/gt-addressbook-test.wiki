@@ -30,4 +30,9 @@ Although there are unit tests that can validate the code, I used test data (a se
 
 ## Running the Application
 
+The application has been built using OpenJDK version 19.0.2, if this is an issue, please let me know.
+
+When you have built and ran the application you should see the following in your terminal:
+
+![image](https://user-images.githubusercontent.com/21173288/215434409-07e7a186-9097-4ccd-9e66-9e458f2cf1bd.png)
 
